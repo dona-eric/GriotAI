@@ -1,5 +1,5 @@
 from qdrant_client import QdrantClient
-from core.config import COLLECTION_NAME, QDRANT_CLOUD_URL, QDRANT_API_KEY, setup_logger
+from core.config import COLLECTION_NAME, setup_logger
 from qdrant_client.http.models import VectorParams, Distance
 
 logger = setup_logger()
@@ -47,11 +47,5 @@ def connect_qdrant(api_key: str, api_url: str):
     except Exception as e:
         logger.error(f"Error the collection {COLLECTION_NAME} not created or existed")
 
-
-if __name__=="__main__":
-    connect_qdrant(
-        api_key=QDRANT_API_KEY,
-        api_url=QDRANT_CLOUD_URL
-    )
 
 
