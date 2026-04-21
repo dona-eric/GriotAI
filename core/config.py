@@ -20,7 +20,12 @@ dotenv.load_dotenv(pathlib.Path(__file__).parent / ".env")
 """.env settings """
 MODELS = [] #list of models 
 
+
+CHUNK_SIZE=500
+CHUNK_OVERLAP=1000
 """qdrant cloud and api openai key"""
+
+GROQ_API_KEY: str=os.environ.get("GRQ_API_KEY", "")
 
 QDRANT_API_KEY: str = os.environ.get('QDRANT_API_KEY')
 QDRANT_CLOUD_URL: str =  os.environ.get("ENDPOINT_URL", "")
