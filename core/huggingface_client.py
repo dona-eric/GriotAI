@@ -23,7 +23,7 @@ def get_embedding_model():
             "device": "cpu"
             },
         encode_kwargs={
-            "normalize_embeddings": False
+            "normalize_embeddings": True
             }
     )
     return embeddings
