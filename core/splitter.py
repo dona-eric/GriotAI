@@ -1,11 +1,11 @@
 from langchain_text_splitters import RecursiveCharacterTextSplitter, MarkdownTextSplitter
-from core.config import setup_loggerger, CHUNK_OVERLAP, CHUNK_SIZE
+from core.config import setup_logger, CHUNK_OVERLAP, CHUNK_SIZE
 from typing import List
 from langchain_core.documents import Document
 import pathlib
 
 
-loggerger = setup_loggerger()
+loggerger = setup_logger()
 # ============= TEXT SPLITTING AND INDEXATION =============
 
 def _split_document_recursive() -> RecursiveCharacterTextSplitter:
